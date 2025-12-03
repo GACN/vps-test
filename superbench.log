@@ -1,0 +1,176 @@
+----------------------------------------------------------------------------------
+ Superbench.sh -- https://www.idcoffer.com/archives/4764
+ Mode  : [0;32mStandard[0m    Version : [0;32m1.3.14[0m
+ Usage : bash <(wget -qO- https://down.vpsaff.net/linux/speedtest/superbench.sh)
+----------------------------------------------------------------------------------
+ CPU Model            : [0;36mIntel(R) Core(TM) i7-8750H CPU @ 2.20GHz[0m
+ CPU Cores            : [0;33m12 Cores [0;36m1599.988 MHz x86_64[0m
+ CPU Cache            : [0;36mL2 256K & [0;33mL3 9216K[0m
+ CPU Flags            : [0;36mAES-NI Enabled & [0;33mVM-x/AMD-V Enabled [0m
+ OS                   : [0;36mKali GNU/Linux Rolling (64 Bit) [0;33mDedicated[0m
+ Kernel               : [0;36m6.16.8+kali-amd64[0m
+ Total Space          : [0;36m59.0 GB / [0;33m227.0 GB [0m
+ Total RAM            : [0;36m MB / [0;33m MB [0;36m( MB Buff)[0m
+ Total SWAP           : [0;36m MB /  MB[0m
+ Uptime               : [0;36m0 days 0 hour 18 min[0m
+ Load Average         : [0;36m1.22, 1.16, 1.03[0m
+ TCP CC               : [0;36mcubic + [0;33mfq_codel[0m
+ Organization         : [0;33mAS31898 Oracle Corporation[0m
+ Location             : [0;36mKampong Loyang / [0;33mSG[0m
+ Region               : [0;36mSingapore[0m
+----------------------------------------------------------------------------------
+ Unlock Test          :
+ Netflix              : [0;32mYes (Region: SG)[0m
+ YouTube Premium      : [0;32mYes (Region: SG)[0m
+ YouTube CDN          : [0;32mSingapore [0m
+ BiliBili China       : [0;32mYes (Region: Mainland Only)[0m
+ TikTok               : [0;32mYes (Region: Singapore-Central)[0m
+ iQIYI International  : [0;32mYes (Region: SG)[0m
+ ChatGPT              : [0;32mYes (Region: SG)[0m
+----------------------------------------------------------------------------------
+ I/O Speed( 1.0GB )   : [0;33m366 MB/s[0m
+ I/O Speed( 1.0GB )   : [0;33m366 MB/s[0m
+ I/O Speed( 1.0GB )   : [0;33m363 MB/s[0m
+ Average I/O Speed    : [0;33m365.0 MB/s[0m
+----------------------------------------------------------------------------------
+ Geekbench v6 Test    :
+       Single Core    : [0;33m  [0m
+        Multi Core    : [0;33m[0m
+----------------------------------------------------------------------------------
+ Node Name        Upload Speed      Download Speed      Latency     Packet Loss         
+[0;33m Speedtest.net    [0;32m28.48 Mbit/s      [0;31m14.75 Mbit/s        [0;36m38.97 ms    [0mNot available       
+[0;33m Shanghai 5G  CU  [0;32m28.98 Mbit/s      [0;31m16.15 Mbit/s        [0;36m46.37 ms    [0mNot available       
+----------------------------------------------------------------------------------
+ Node Name        Upload Speed      Download Speed      Latency     Packet Loss         
+[0;33m Hong Kong    CN  [0;32m27.43 Mbit/s      [0;31m16.25 Mbit/s        [0;36m286.07 ms   [0m3.4%                
+[0;33m Taiwan       CN  [0;32m28.69 Mbit/s      [0;31m10.33 Mbit/s        [0;36m307.23 ms   [0mNot available       
+[0;33m Tokyo        JP  [0;32m25.94 Mbit/s      [0;31m11.63 Mbit/s        [0;36m334.34 ms   [0m3.1%                
+[0;33m Los Angeles  US  [0;32m25.43 Mbit/s      [0;31m14.80 Mbit/s        [0;36m503.88 ms   [0m0.4%                
+----------------------------------------------------------------------------------
+
+NextTrace to China, Guangzhou CT (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 202.96.128.166, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m*[0;22m
+[93;1m2 [0;22m  [37;1m202.96.128.166 [0;22m [92;1mAS4134  [0;22m [92;1m[CHINANET-GD]   [0;22m [37;1mGuangzhou[0;22m [37;1mGuangdong Province[0;22m [37;1mChina[0;22m [37;1m[0;22m chinatelecom.com.cn  电信
+    [90;1mcache-b.guangzhou.gd.cn                [0;22m   [96;1m13.75 ms[0;22m
+
+NextTrace to China, Shanghai CT (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 202.96.209.133, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m202.96.209.133 [0;22m [92;1mAS4812  [0;22m [92;1m[CHINANET-SH]   [0;22m [37;1mShanghai[0;22m [37;1mChina[0;22m [37;1m[0;22m [37;1m[0;22m chinatelecom.cn  电信
+    [90;1mns-pd.online.sh.cn                     [0;22m   [96;1m40.09 ms[0;22m
+
+NextTrace to China, Beijing CT (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 180.149.128.9, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m*[0;22m
+[93;1m2 [0;22m  [37;1m*[0;22m
+[93;1m3 [0;22m  [37;1m*[0;22m
+[93;1m4 [0;22m  [37;1m*[0;22m
+[93;1m5 [0;22m  [37;1m*[0;22m
+[93;1m6 [0;22m  [37;1m*[0;22m
+[93;1m7 [0;22m  [37;1m*[0;22m
+[93;1m8 [0;22m  [37;1m*[0;22m
+[93;1m9 [0;22m  [37;1m*[0;22m
+[93;1m10[0;22m  [37;1m*[0;22m
+[93;1m11[0;22m  [37;1m*[0;22m
+[93;1m12[0;22m  [37;1m*[0;22m
+[93;1m13[0;22m  [37;1m*[0;22m
+[93;1m14[0;22m  [37;1m*[0;22m
+[93;1m15[0;22m  [37;1m*[0;22m
+[93;1m16[0;22m  [37;1m*[0;22m
+[93;1m17[0;22m  [37;1m*[0;22m
+[93;1m18[0;22m  [37;1m*[0;22m
+[93;1m19[0;22m  [37;1m*[0;22m
+[93;1m20[0;22m  [37;1m*[0;22m
+[93;1m21[0;22m  [37;1m*[0;22m
+[93;1m22[0;22m  [37;1m*[0;22m
+[93;1m23[0;22m  [37;1m*[0;22m
+[93;1m24[0;22m  [37;1m*[0;22m
+[93;1m25[0;22m  [37;1m*[0;22m
+[93;1m26[0;22m  [37;1m*[0;22m
+[93;1m27[0;22m  [37;1m*[0;22m
+[93;1m28[0;22m  [37;1m*[0;22m
+[93;1m29[0;22m  [37;1m*[0;22m
+[93;1m30[0;22m  [37;1m*[0;22m
+
+NextTrace to China, Guangzhou CU (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 210.21.4.130, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m210.21.4.130   [0;22m [92;1mAS17622 [0;22m [92;1m                [0;22m [37;1mGuangzhou[0;22m [37;1mGuangdong Province[0;22m [37;1mChina[0;22m [37;1m天河区[0;22m chinaunicom.cn  联通
+    [90;1mgz1-dns.gdgz.cncnet.net                [0;22m   [96;1m50.85 ms[0;22m
+
+NextTrace to China, Shanghai CU (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 210.22.97.1, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m210.22.97.1    [0;22m [92;1mAS17621 [0;22m [92;1m[CNCNET-SH]     [0;22m [37;1mShanghai[0;22m [37;1mChina[0;22m [37;1m[0;22m [37;1m闵行区[0;22m chinaunicom.cn  联通
+    [90;1m                                       [0;22m   [96;1m42.95 ms[0;22m
+
+NextTrace to China, Beijing CU (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 123.125.99.1, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m*[0;22m
+[93;1m2 [0;22m  [37;1m*[0;22m
+[93;1m3 [0;22m  [37;1m*[0;22m
+[93;1m4 [0;22m  [37;1m*[0;22m
+[93;1m5 [0;22m  [37;1m*[0;22m
+[93;1m6 [0;22m  [37;1m*[0;22m
+[93;1m7 [0;22m  [37;1m*[0;22m
+[93;1m8 [0;22m  [37;1m*[0;22m
+[93;1m9 [0;22m  [37;1m*[0;22m
+[93;1m10[0;22m  [37;1m*[0;22m
+[93;1m11[0;22m  [37;1m*[0;22m
+[93;1m12[0;22m  [37;1m*[0;22m
+[93;1m13[0;22m  [37;1m*[0;22m
+[93;1m14[0;22m  [37;1m*[0;22m
+[93;1m15[0;22m  [37;1m*[0;22m
+[93;1m16[0;22m  [37;1m*[0;22m
+[93;1m17[0;22m  [37;1m*[0;22m
+[93;1m18[0;22m  [37;1m*[0;22m
+[93;1m19[0;22m  [37;1m*[0;22m
+[93;1m20[0;22m  [37;1m*[0;22m
+[93;1m21[0;22m  [37;1m*[0;22m
+[93;1m22[0;22m  [37;1m*[0;22m
+[93;1m23[0;22m  [37;1m*[0;22m
+[93;1m24[0;22m  [37;1m*[0;22m
+[93;1m25[0;22m  [37;1m*[0;22m
+[93;1m26[0;22m  [37;1m*[0;22m
+[93;1m27[0;22m  [37;1m*[0;22m
+[93;1m28[0;22m  [37;1m*[0;22m
+[93;1m29[0;22m  [37;1m*[0;22m
+[93;1m30[0;22m  [37;1m*[0;22m
+
+NextTrace to China, Guangzhou CM (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 120.196.165.24, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m*[0;22m
+[93;1m2 [0;22m  [37;1m120.196.165.24 [0;22m [92;1mAS56040 [0;22m [92;1m[APNIC-AP]      [0;22m [37;1mShenzhen[0;22m [37;1mGuangdong Province[0;22m [37;1mChina[0;22m [37;1m[0;22m gd.10086.cn  移动
+    [90;1mns6.gd.cnmobile.net                    [0;22m   [96;1m3.80 ms[0;22m
+
+NextTrace to China, Shanghai CM (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 211.136.112.200, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m211.136.112.200[0;22m [92;1mAS24400 [0;22m [92;1m[CMNET]         [0;22m [37;1mShanghai[0;22m [37;1mChina[0;22m [37;1m[0;22m [37;1m浦东新区[0;22m sh.10086.cn  移动
+    [90;1m                                       [0;22m   [96;1m40.20 ms[0;22m
+
+NextTrace to China, Beijing CM (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 111.201.101.156, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m111.201.101.156[0;22m [92;1mAS4808  [0;22m [92;1m[APNIC-AP]      [0;22m [37;1mBeijing[0;22m [37;1mChina[0;22m [37;1m[0;22m [37;1m[0;22m www.bbn.com.cn 
+    [90;1m                                       [0;22m   [96;1m51.08 ms[0;22m
+
+NextTrace to China, Beijing Dr.Peng Network IDC Network (ICMP Mode, Max 30 Hop)
+============================================================
+traceroute to 211.167.230.100, 30 hops max, 52 bytes payload, ICMP mode
+[93;1m1 [0;22m  [37;1m211.167.230.100[0;22m [92;1mAS9819  [0;22m [92;1m                [0;22m [37;1mBeijing[0;22m [37;1mChina[0;22m [37;1m[0;22m [37;1m[0;22m drpeng.com.cn 
+    [90;1m                                       [0;22m   [96;1m41.57 ms[0;22m
+----------------------------------------------------------------------------------
+ Finished in  : 11 min 54 sec
+ Timestamp    : 2025-12-02 17:27:01 GMT+8
+----------------------------------------------------------------------------------
+ Share result:
+ · https://browser.geekbench.com/v6/cpu/15347723
+ · https://www.speedtest.net/result/c/a9cad619-ce65-4346-840b-8f07353d51e7
+ · https://paste.debian.net/1411739/
+----------------------------------------------------------------------------------
